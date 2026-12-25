@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: parallel-translator
-    runtime: python
-    plan: free
-    buildCommand: ""
-    startCommand: python app.py
